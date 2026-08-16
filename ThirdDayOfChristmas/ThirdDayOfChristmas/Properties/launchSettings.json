@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ThirdDayOfChristmas": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
